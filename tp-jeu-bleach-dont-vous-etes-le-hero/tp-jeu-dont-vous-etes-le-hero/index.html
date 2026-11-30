@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090d">
+  <title>Bleach — Les sables de Hueco Mundo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="img/logo_.jpg" alt="Logo du jeu" class="logo" onerror="this.style.display='none'">
+      <div class="heading-group">
+        <p class="eyebrow">UNE AVENTURE DONT TU ES LE HÉROS</p>
+        <h1 class="site-title">BLEACH <span>— HUECO MUNDO</span></h1>
+      </div>
+      <div class="header-actions">
+        <button id="sound-toggle" class="utility-button" type="button" aria-pressed="true">♫ Son : activé</button>
+        <button id="restart-button" class="utility-button restart-button" type="button">↻ Recommencer</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="game">
+    <section class="scene" aria-label="Illustration de la scène">
+      <div class="scene-frame" id="scene-frame">
+        <img src="img/start-game.jpg" alt="Les sables blancs de Hueco Mundo" id="scene-image" onerror="this.dataset.missing='true'">
+        <div class="scene-overlay"></div>
+        <p id="scene-caption" class="scene-caption">HUECO MUNDO · LE DÉSERT BLANC</p>
+      </div>
+      <div class="inventory-panel">
+        <div class="inventory-heading"><p class="panel-title">Inventaire</p><span id="inventory-count">0 objet</span></div>
+        <div id="inventory" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="story" aria-live="polite" aria-atomic="false">
+      <p class="story-kicker" id="story-kicker">PROLOGUE</p>
+      <h2 id="story-title">Le réveil dans le désert blanc</h2>
+      <p id="story-text">Le silence. Une étendue infinie de sable blanc s'étend devant toi. Au loin, d'immenses piliers rouges s'élèvent vers un ciel sombre. Tu ne sais pas où tu es, ni qui tu es. Tu ignores même ce qui t'est arrivé.</p>
+      <div id="choices"></div>
+      <p id="story-status" class="story-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <div id="effect-layer" class="effect-layer" aria-hidden="true"></div>
+  <audio id="background-audio" preload="none" loop></audio>
+  <audio id="event-audio" preload="none"></audio>
+
+  <footer class="site-footer"><p>© BLEACH — LES SABLES DE HUECO MUNDO</p><p class="footer-note">Projet narratif fan-made · Les chemins de l'histoire dépendent de tes choix.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
